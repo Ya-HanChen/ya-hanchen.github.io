@@ -22,7 +22,7 @@ of Political Science* 1–24. [[Replication]](https://dataverse.harvard.edu/data
 - Zheng-Han Wang and Ya-Han Chen (2026). **[One More Time One More Chance: Electoral
 Deposit Refunds and Politicians’ Decisions to Re-Contest Election.](https://doi.org/10.1017/S1468109926100371)** *Japanese Journal of Political Science* 1-17. [[Replication]](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/SEFZJR)
 
-- Ya-Han Chen and Yung-Ming Hsu (2026). **[When Partisanship Widens and Institutions Narrow: Reversing Fenno’s Paradox in Taiwan’s Mixed-Member System.]()** *Taiwan Journal of Democracy*.
+- Ya-Han Chen and Yung-Ming Hsu (2026). **[When Partisanship Widens and Institutions Narrow: Reversing Fenno’s Paradox in Taiwan’s Mixed-Member System.](https://www.tfd.org.tw/backend/upload/publish/quarterly/1535a1103a0c8443d5d300d20af22461.pdf)** *Taiwan Journal of Democracy*.
 
 - Po-Chun Wu, Ya-Han Chen, Chia-Wei Chang, and Yung-Ming Hsu (2026). **[Reverse Coattail vs. Strategic Reversal: The Effect of District Legislators on Presidential Voting in Taiwan.](https://journals.sagepub.com/doi/10.1177/00219096261424243)** *Journal of Asian and African Studies*.
 
@@ -40,6 +40,7 @@ Deposit Refunds and Politicians’ Decisions to Re-Contest Election.](https://do
   (corresponding author; with Po-Chun Wu, Yu-Chen Hsieh, and Yung-Ming Hsu.)
 - **When Words Shape Law: AI-Driven Causal Inference of Bill Passage in Taiwan’s Legislative Yuan.** Paper presented at the Japanese Society for Quantitative Political Science (JSQPS) 2026 Winter Meeting, Tokyo, Waseda University, 6-7 January 2026.
   (corresponding author; with Ya-Tsun Chieh, Po-Chun Wu, Yung-Ming Hsu.)
+- **Mediated Coattail Effects in Taiwan: A Parallel Randomization Design** Paper presented at the Japanese Society for Quantitative Political Science (JSQPS) 2026 Winter Meeting, Tokyo, Waseda University, 6-7 January 2026.
 - **Male’s Privilege on Economic Issues? A Survey Experiment on Candidates’ Gender and Economic Issue Ownership.** Paper presented at the 2025 Annual Conference of the Taiwanese Political Science Association, Taipei, National Chengchi University, 29-30, November 2025.
   (with Fang-Yu Chen.)
 - **Who Legislates with Whom, and on What? Network and Text Evidence from Taiwan’s Legislative Transformation.** Paper presented at the 2025 Annual Conference of the Taiwanese Political Science Association, Taipei, National Chengchi University, 29-30, November 2025.
