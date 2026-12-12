@@ -12,7 +12,7 @@ nav: cv
 </nav>
 
 <iframe
-  src="/Han_CV__1126.pdf"
+  src="/Han_CV__1126.pdf?v=20261127"
   title="Ya-Han Chen CV"
   style="width: 100%; height: 850px; border: 1px solid #ddd;">
 </iframe>
