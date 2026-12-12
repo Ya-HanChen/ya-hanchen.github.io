@@ -33,6 +33,7 @@ Deposit Refunds and Politicians’ Decisions to Re-Contest Election.](https://do
 (corresponding author; with Yung-Ming Hsu)
 
 ## Conference Papers
+- **Love at First Sight? The Effect of Middle Ballot Position on Vote Share.** Paper presented at the 2026 Annual Conference of the Taiwanese Political Science Association, Kaohsiung, National Sun Yat-sen University, 14-15 November 2026. (corresponding author; with Zheng-Han Wang.)
 - **When Words Shape Law: AI-Based Counterfactual Analysis of Taiwan’s Legislature.** Paper presented at the 2026 American Political Science Association (APSA) Annual Meeting, Vancouver, Boston, 3-6 September 2026. (with Po-Chun Wu, Ya-Tsun Chieh, and Yung-Ming Hsu.)
 - **Do Reserved Seats Mobilize Marginal Voters? Evidence from Indigenous Electoral Districts in Taiwan.** Paper presented at the 18th International Conference on Parliamentary Studies, Taipei, Soochow University, 6-7 June 2026.
   (corresponding author; with Yung-Ming Hsu.)
