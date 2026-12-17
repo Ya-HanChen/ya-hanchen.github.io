@@ -33,6 +33,8 @@ Deposit Refunds and Politicians’ Decisions to Re-Contest Election.](https://do
 (corresponding author; with Yung-Ming Hsu)
 
 ## Conference Papers
+- **Do Primary Election Losers Support Electoral Reform? Evidence from California’s Proposition 4.** Paper presented at the 2027 Midwest Political Science Association, Chicago, 1-4 April 2027. (scheduled)
+- **Breaking the Double Bind? Spillovers from Female Legislative Incumbency to Executive Elections.** Paper presented at the 2027 Midwest Political Science Association, Chicago, 1-4 April 2027. (scheduled)
 - **Love at First Sight? The Effect of Middle Ballot Position on Vote Share.** Paper presented at the 2026 Annual Conference of the Taiwanese Political Science Association, Kaohsiung, National Sun Yat-sen University, 14-15 November 2026. (corresponding author; with Zheng-Han Wang.)
 - **When Words Shape Law: AI-Based Counterfactual Analysis of Taiwan’s Legislature.** Paper presented at the 2026 American Political Science Association (APSA) Annual Meeting, Vancouver, Boston, 3-6 September 2026. (with Po-Chun Wu, Ya-Tsun Chieh, and Yung-Ming Hsu.)
 - **Do Reserved Seats Mobilize Marginal Voters? Evidence from Indigenous Electoral Districts in Taiwan.** Paper presented at the 18th International Conference on Parliamentary Studies, Taipei, Soochow University, 6-7 June 2026.
